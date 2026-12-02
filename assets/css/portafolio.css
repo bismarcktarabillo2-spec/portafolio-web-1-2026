@@ -24,3 +24,5 @@ a{color:inherit}a:hover{color:var(--accent)}
 .footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted)}.footer a{color:var(--ink)}.footer a:hover{color:var(--accent)}
 .notice{border-left:4px solid var(--accent);background:var(--panel2);padding:1rem 1.25rem;border-radius:.4rem}.notice p{margin:0}
 @media(max-width:767px){.hero{padding:5rem 0 3rem}.hero-graphic{min-height:240px}.section{padding:3.5rem 0}.member-card{padding:1.5rem}}
+
+.unit-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.25rem}.unit-nav a{border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;color:var(--ink);font-weight:700;text-decoration:none}.unit-nav a:hover{border-color:var(--accent);color:var(--accent)}[id^="unidad-"]{scroll-margin-top:5rem}

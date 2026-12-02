@@ -14,11 +14,11 @@ Sitio grupal con una página individual para cada integrante.
 ## Estructura
 
 - `index.html`: portada del equipo.
-- `bismarck/index.html`: actividades individuales de Bismarck, con nueve prácticas web y trece tarjetas adicionales de evidencias y trabajo colaborativo.
+- `bismarck/index.html`: actividades individuales de Bismarck, con veintidós tarjetas organizadas por unidad. Cada actividad tiene su propia carpeta en `bismarck/actividades/`.
 - `matt/index.html`: página individual de Matías, con el proyecto colaborativo AUREUM y espacio para sus entregas.
 - `assets/`: Bootstrap y estilos locales del portafolio.
 
-Los archivos de cada práctica están en `bismarck/actividades/` y `matt/actividades/`. Las evidencias adicionales de Bismarck están en `bismarck/evidencias/`. Algunas rutas de recursos se corrigieron para que las entregas funcionen en GitHub Pages. Las tarjetas muestran capturas cuando existían en Teams y, en los demás casos, una vista previa del proyecto.
+Los archivos de cada práctica están en `bismarck/actividades/` y `matt/actividades/`. Las evidencias adicionales de Bismarck también están en carpetas propias dentro de `bismarck/actividades/`. Se conserva la URL anterior del PDF de la infografía Bootstrap para no romper enlaces ya compartidos. Algunas rutas de recursos se corrigieron para que las entregas funcionen en GitHub Pages. Las tarjetas muestran capturas cuando existían en Teams y, en los demás casos, una vista previa del proyecto.
 
 ## Trabajo en ramas
 
