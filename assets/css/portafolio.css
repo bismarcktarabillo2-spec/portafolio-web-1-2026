@@ -26,3 +26,9 @@ a{color:inherit}a:hover{color:var(--accent)}
 @media(max-width:767px){.hero{padding:5rem 0 3rem}.hero-graphic{min-height:240px}.section{padding:3.5rem 0}.member-card{padding:1.5rem}}
 
 .unit-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.25rem}.unit-nav a{border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;color:var(--ink);font-weight:700;text-decoration:none}.unit-nav a:hover{border-color:var(--accent);color:var(--accent)}[id^="unidad-"]{scroll-margin-top:5rem}
+/* Accesibilidad: respetar la preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
